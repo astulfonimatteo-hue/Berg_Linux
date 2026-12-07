@@ -15,7 +15,7 @@ BergOS is developed incrementally across two specialized editions: **Standard** 
 - **Introduce BergOS Standard:** 64-bit (`x86_64`) modern flagship edition based on Debian 13 with KDE Plasma.
 - Baseline system architecture, initial boot stability testing, and live ISO environment verification across real hardware and virtual machines.
 
-### v1.3 — BergOS Lite: Modular Software Selection & Adaptive Hardware Configuration
+### [v1.3 — BergOS Lite: Modular Software Selection & Adaptive Hardware Configuration](https://github.com/astulfonimatteo-hue/BergOS-Lite-Edition/releases/tag/v1.3)
 
 - **BergOS Lite Edition:** Lightweight Arch Linux desktop built on XFCE (X11) and LightDM, focused on efficiency, reduced resource consumption, and hardware compatibility.
 - **Branded Calamares Installer:** BergOS-branded installation experience with UEFI/GPT partitioning, GRUB bootloader, and an automatic cleanup step that turns the live image into a regular installed system.
@@ -29,7 +29,7 @@ BergOS is developed incrementally across two specialized editions: **Standard** 
 - **Multilingual Tools:** BergOS tools follow the system language (English and Italian).
 - **Release Testing:** Full installation test on virtual machine and real hardware, first-boot hardware profile verification, and published ISO size and checksums.
 
-### v1.4 — BergOS Standard: Enhanced Installation & Full Desktop Experience
+### [v1.4 — BergOS Standard: Enhanced Installation & Full Desktop Experience](https://github.com/astulfonimatteo-hue/BergOS-Standard-Edition/releases/tag/v1.4)
 
 - **BergOS Standard Edition:** Complete desktop experience built on KDE Plasma (Wayland) and SDDM, with a lean base system and optional extra software.
 - **Branded Calamares Installer:** Customized and BergOS-branded Calamares installation experience, featuring edition-specific configurations.
